@@ -1,0 +1,9 @@
+{
+  "perpustakaan": "Perpustakaan STMIK Tazkia",
+  "koleksi": [
+    { "judul": "Docker Deep Dive", "penulis": "Nigel Poulton", "genre": "Teknologi", "tahun": 2023 },
+    { "judul": "The Linux Command Line", "penulis": "William Shotts", "genre": "Teknologi", "tahun": 2022 },
+    { "judul": "Computer Networking: A Top-Down Approach", "penulis": "Kurose & Ross", "genre": "Jaringan", "tahun": 2021 },
+    { "judul": "Clean Code", "penulis": "Robert C. Martin", "genre": "Rekayasa Perangkat Lunak", "tahun": 2020 }
+  ]
+}
